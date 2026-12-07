@@ -57,7 +57,7 @@ clap = { version = "4", features = ["derive"], optional = true }
 
 [dev-dependencies]
 tokio-test = "0.4"
-criterion = "0.5"
+criterion = "0.8"
 futures = "0.3"
 
 [[bench]]
